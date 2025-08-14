@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Even Numbers from 1 to 50</title>
+</head>
+<body>
+
+<h2>Even Numbers from 1 to 50</h2>
+<p id="output"></p>
+
+<script>
+let result = "";
+
+for (let i = 1; i <= 50; i++) {
+    if (i % 2 === 0) {
+        result += i + " ";
+    }
+}
+
+document.getElementById("output").innerHTML = result;
+</script>
+
+</body>
+</html>
